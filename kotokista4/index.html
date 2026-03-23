@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kotokista - 英語学習×タイピング練習アプリ。英単語・文章をタイピングして英語力とタイピングスキルを同時に向上。">
+  <title>Kotokista - 英語タイピング練習</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Noto+Sans+JP:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1>Kotokista</h1>
+      <p class="subtitle">英語 × タイピング練習</p>
+    </header>
+
+    <!-- Stats -->
+    <div class="stats-grid" id="stats-grid">
+      <div class="stat-item">
+        <div class="stat-value" id="stat-wpm">0</div>
+        <div class="stat-label">Best WPM</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="stat-accuracy">0%</div>
+        <div class="stat-label">正確率</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="stat-streak">0</div>
+        <div class="stat-label">連続日数</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="stat-points">0</div>
+        <div class="stat-label">ポイント</div>
+      </div>
+    </div>
+
+    <!-- Daily Bonus -->
+    <div class="daily-bonus" id="daily-bonus">
+      <span class="bonus-icon">🎁</span>
+      <span id="bonus-text">デイリーボーナスをゲット！ +10pt</span>
+    </div>
+
+    <!-- Mode Selection -->
+    <div id="mode-screen">
+      <div class="mode-grid">
+        <button class="mode-btn" id="btn-word-mode" data-mode="word">
+          <span class="icon">📚</span>
+          <div class="mode-info">
+            <h3>単語モード</h3>
+            <p>5語ずつの単語タイピング</p>
+          </div>
+        </button>
+        <button class="mode-btn" id="btn-sentence-mode" data-mode="sentence">
+          <span class="icon">✍️</span>
+          <div class="mode-info">
+            <h3>文章モード</h3>
+            <p>5文ずつの例文タイピング</p>
+          </div>
+        </button>
+        <button class="mode-btn" id="btn-basic-mode" data-mode="basic">
+          <span class="icon">🔤</span>
+          <div class="mode-info">
+            <h3>基礎練習</h3>
+            <p>ホームポジションから練習</p>
+          </div>
+        </button>
+        <button class="mode-btn" id="btn-review-mode" data-mode="review">
+          <span class="icon">🔄</span>
+          <div class="mode-info">
+            <h3>復習モード</h3>
+            <p>間違えた問題を練習</p>
+          </div>
+        </button>
+      </div>
+    </div>
+
+    <!-- Group Selection -->
+    <div id="group-screen" class="hidden fade-in-up">
+      <div class="section-title">
+        <button class="back-btn" id="btn-back-mode">←</button>
+        <span id="group-title">グループを選択</span>
+      </div>
+      <div class="group-grid" id="group-grid"></div>
+    </div>
+
+    <!-- Basic Typing Category Selection -->
+    <div id="basic-screen" class="hidden fade-in-up">
+      <div class="section-title">
+        <button class="back-btn" id="btn-back-basic">←</button>
+        <span>基礎練習 - カテゴリ選択</span>
+      </div>
+      <div class="basic-category-grid">
+        <button class="basic-category-btn" data-category="homeRow">
+          <span class="cat-icon">🏠</span>
+          <span class="cat-name">ホームポジション</span>
+          <span class="cat-desc">asdf jkl;</span>
+        </button>
+        <button class="basic-category-btn" data-category="topRow">
+          <span class="cat-icon">⬆️</span>
+          <span class="cat-name">上段キー</span>
+          <span class="cat-desc">qwer tyui op</span>
+        </button>
+        <button class="basic-category-btn" data-category="bottomRow">
+          <span class="cat-icon">⬇️</span>
+          <span class="cat-name">下段キー</span>
+          <span class="cat-desc">zxcv bnm</span>
+        </button>
+        <button class="basic-category-btn" data-category="numbers">
+          <span class="cat-icon">🔢</span>
+          <span class="cat-name">数字キー</span>
+          <span class="cat-desc">1234 5678 90</span>
+        </button>
+        <button class="basic-category-btn" data-category="commonPhrases">
+          <span class="cat-icon">💬</span>
+          <span class="cat-name">よく使うフレーズ</span>
+          <span class="cat-desc">日常英語フレーズ</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
